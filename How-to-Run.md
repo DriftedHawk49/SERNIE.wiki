@@ -10,5 +10,5 @@ Instructions for Windows System.
 6. Application is accessible on URL `http://localhost:4200` 
 
 **NOTE 1 : Database is not attached with this project. So it will start from scratch, to see dashboards, you will have to create dummy accounts.**
-**NOTE 2 : This Application uses GOOGLE MAPS JAVASCRIPT API for Frontend. So, you will have to use your own API KEY and enter in src/index.html in place of "ENTER YOUR GOOGLE MAPS API HERE".  **
+**NOTE 2 : This Application uses GOOGLE MAPS JAVASCRIPT API for Frontend. So, you will have to use your own API KEY and enter in src/index.html in place of "ENTER YOUR GOOGLE MAPS API HERE".**
 
