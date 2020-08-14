@@ -9,3 +9,5 @@ Instructions for Windows System.
 5. In main directory, open Windows powershell or CMD and type `ng serve`. This will start angular server. 
 6. Application is accessible on URL `http://localhost:4200` 
 
+**NOTE : Database is not attached with this project. So it will start from scratch, to see dashboards, you will have to create dummy accounts.**
+
